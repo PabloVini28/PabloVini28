@@ -1,51 +1,54 @@
-# 👋 Hi there, I'm **Pablo** — Welcome to my GitHub!
+# Hi, I'm Pablo 👋
 
-🎓 I'm currently pursuing a **Bachelor’s degree in Software Engineering** at **UFC** (Federal University of Ceará).
+**Software Engineer · Product Owner · Full Stack** — based in Ceará, Brazil (UTC−3) and **open to remote opportunities**.
 
-💼 I'm working as a **Back-End Developer** in **Java Spring Boot**, while diving deep into:
+I hold a **B.Sc. in Software Engineering** from the Federal University of Ceará (UFC). I like sitting between product and code: understanding what people need, turning it into clear requirements and helping the team ship it with quality.
 
-- 🌐 **Web Development**
-- ⚙️ **Electron Apps**
-- 📱 **Android Studio**
+- 🧭 Former **Tech Lead** at LAMPI (IFCE), an innovation lab — architecture, code quality, requirements and deadlines
+- ⚙️ Back-end developer with **Java & Spring Boot** — REST APIs, business logic, security and databases
+- 🧪 **Product Owner and QA** on academic and real-client projects
+- 👨‍🏫 Programming tutor since 2022, teaching public high-school students to code
 
-## 🧠 Languages I Use
+## 🚀 Featured projects
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white) 
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white) 
-![Java](https://img.shields.io/badge/Java-%23FF5733?style=for-the-badge&logo=openjdk&logoColor=white) 
-![Python](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue) 
-![Kotlin](https://img.shields.io/badge/Kotlin-%237F52FF?style=for-the-badge&logo=kotlin&logoColor=white)  
-<br>
-![HTML](https://img.shields.io/badge/HTML-FF4500?style=for-the-badge&logo=html5&logoColor=white) 
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white) 
-![JavaScript](https://img.shields.io/badge/JavaScript-%23323330?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+| Project | What it is | My role | Stack |
+|---|---|---|---|
+| [**SIGA**](https://github.com/eujuliomorais/sistema-gestao-associados-SIGA) | Member management system for a cultural association (real client), issuing PDF membership cards with public validation | QA | React, TypeScript, Spring Boot, PostgreSQL, Docker |
+| [**ColetaCarbono**](https://github.com/PiES3/ColetaCarbono) | API for recycling companies that calculates avoided carbon emissions and their financial value | Product Owner & QA | Python, FastAPI, SQLAlchemy, JWT |
+| [**CineTrailer**](https://github.com/eujuliomorais/CineTrailer) | Android movie app with trailers, favorites and daily suggestions (TMDB API) | Developer (team of 2) | Kotlin, Jetpack Compose, Retrofit, Room |
+| [**Hospital Appointment System**](https://github.com/PabloVini28/appointment-system) | Appointment scheduling API with JWT authentication and email notifications | Developer | Java, Spring Boot, Spring Security |
+| [**PizzaPlace**](https://github.com/PabloVini28/pizzaplace-backend) | Full-stack restaurant system ([front end](https://github.com/PabloVini28/pizzaplace-frontend)) | Developer | Spring Boot, JPA, PostgreSQL, JavaScript |
+| [**Corpo em Forma**](https://github.com/PabloVini28/corpoemforma-gestao) | Gym management ERP | Developer | React, Material UI, Node.js/Express |
 
-## 🛠️ Tools & Technologies
+## 🛠️ Tech stack
 
-![Spring](https://img.shields.io/badge/Spring-%236DB33F?style=for-the-badge&logo=spring&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)  ![React](https://img.shields.io/badge/React-%2320232a?style=for-the-badge&logo=react&logoColor=%2361DAFB)  ![Electron.js](https://img.shields.io/badge/Electron-191970?style=for-the-badge&logo=Electron&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-%23F24E1E?style=for-the-badge&logo=figma&logoColor=white) ![MaterialUI](https://img.shields.io/badge/Material%20UI-%23FFFFFF?style=for-the-badge&logo=MUI&logoColor=#007FFF)
+**Back end**<br>
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
-## 🗄️ Databases
+**Front end & mobile**<br>
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192?style=for-the-badge&logo=postgresql&logoColor=white)
+**Data, DevOps & tools**<br>
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Scrum](https://img.shields.io/badge/Scrum-0052CC?style=for-the-badge&logo=jira&logoColor=white)
 
-## 🖥️ Operating Systems & Version Control
+## 🌎 Languages
 
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+Portuguese (native) · English (advanced reading & writing, improving my speaking every day)
 
-![Git](https://img.shields.io/badge/Git-%23F05033?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-%23121011?style=for-the-badge&logo=github&logoColor=white)
+## 📫 Get in touch
 
-
-### SOCIAL MEDIAS 💬
-
-[![INSTAGRAM](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/pablovinix_?igshid=OGQ5ZDc2ODk2ZA==)
-[![TELEGRAM](https://img.shields.io/badge/Telegram-26A5E4.svg?style=for-the-badge&logo=Telegram&logoColor=white)](https://t.me/PabloVini2811)
-[![GMAIL](https://img.shields.io/badge/Gmail-EA4335.svg?style=for-the-badge&logo=Gmail&logoColor=white)](https://mail.google.com/mail/u/0/?fs=1&tf=cm&source=mailto&to=pablo.araujo@alu.ufc.br)
-[![LINKEDIN](https://img.shields.io/badge/LinkedIn-0A66C2.svg?style=for-the-badge&logo=LinkedIn&logoColor=white)](https://www.linkedin.com/in/pablovinicios)
-[![YOUTUBE](https://img.shields.io/badge/YOUTUBE-FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)](https://www.youtube.com/@PabloVini_Araujo) 
-[![CV](https://img.shields.io/badge/CVLattes-0047AB.svg?style=for-the-badge&logo=Lattes&logoColor=white)](http://lattes.cnpq.br/8858311701821906)
-
-
-### THANKS FOR READING, BYE BYE 😁
-![ezgif com-animated-gif-maker](https://github.com/PabloVini28/PabloVini28/assets/128994831/df6214af-5e31-4fc0-b6e6-b97073ef1a4f)
-
-    
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pablovinicios)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pablovsa2811@gmail.com)
